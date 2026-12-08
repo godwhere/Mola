@@ -1,0 +1,231 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+
+		A10000000000000000000001 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					A10000000000000000000010 = {CreatedOnToolsVersion = 27.2;};
+					A10000000000000000000011 = {CreatedOnToolsVersion = 27.2; TestTargetID = A10000000000000000000010;};
+					A10000000000000000000012 = {CreatedOnToolsVersion = 27.2; TestTargetID = A10000000000000000000010;};
+				};
+			};
+			buildConfigurationList = A10000000000000000000040;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = ("zh-Hans", en, Base);
+			mainGroup = A10000000000000000000002;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A10000000000000000000003;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (A10000000000000000000010, A10000000000000000000011, A10000000000000000000012);
+		};
+
+		A10000000000000000000002 = {
+			isa = PBXGroup;
+			children = (A10000000000000000000004, A10000000000000000000005, A10000000000000000000006, A10000000000000000000003);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000003 = {
+			isa = PBXGroup;
+			children = (A10000000000000000000007, A10000000000000000000008, A10000000000000000000009);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000004 = {isa = PBXFileSystemSynchronizedRootGroup; path = Mola; sourceTree = "<group>";};
+		A10000000000000000000005 = {isa = PBXFileSystemSynchronizedRootGroup; path = MolaTests; sourceTree = "<group>";};
+		A10000000000000000000006 = {isa = PBXFileSystemSynchronizedRootGroup; path = MolaUITests; sourceTree = "<group>";};
+		A10000000000000000000007 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Mola.app; sourceTree = BUILT_PRODUCTS_DIR;};
+		A10000000000000000000008 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = MolaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR;};
+		A10000000000000000000009 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = MolaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR;};
+
+		A10000000000000000000010 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000041;
+			buildPhases = (A10000000000000000000020, A10000000000000000000021, A10000000000000000000022);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (A10000000000000000000004);
+			name = Mola;
+			productName = Mola;
+			productReference = A10000000000000000000007;
+			productType = "com.apple.product-type.application";
+		};
+		A10000000000000000000011 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000042;
+			buildPhases = (A10000000000000000000023, A10000000000000000000024, A10000000000000000000025);
+			buildRules = ();
+			dependencies = (A10000000000000000000031);
+			fileSystemSynchronizedGroups = (A10000000000000000000005);
+			name = MolaTests;
+			productName = MolaTests;
+			productReference = A10000000000000000000008;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A10000000000000000000012 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000043;
+			buildPhases = (A10000000000000000000026, A10000000000000000000027, A10000000000000000000028);
+			buildRules = ();
+			dependencies = (A10000000000000000000033);
+			fileSystemSynchronizedGroups = (A10000000000000000000006);
+			name = MolaUITests;
+			productName = MolaUITests;
+			productReference = A10000000000000000000009;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		A10000000000000000000020 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A10000000000000000000021 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A10000000000000000000022 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A10000000000000000000023 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A10000000000000000000024 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A10000000000000000000025 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A10000000000000000000026 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A10000000000000000000027 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A10000000000000000000028 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+
+		A10000000000000000000030 = {isa = PBXContainerItemProxy; containerPortal = A10000000000000000000001; proxyType = 1; remoteGlobalIDString = A10000000000000000000010; remoteInfo = Mola;};
+		A10000000000000000000031 = {isa = PBXTargetDependency; target = A10000000000000000000010; targetProxy = A10000000000000000000030;};
+		A10000000000000000000032 = {isa = PBXContainerItemProxy; containerPortal = A10000000000000000000001; proxyType = 1; remoteGlobalIDString = A10000000000000000000010; remoteInfo = Mola;};
+		A10000000000000000000033 = {isa = PBXTargetDependency; target = A10000000000000000000010; targetProxy = A10000000000000000000032;};
+
+		A10000000000000000000040 = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000050, A10000000000000000000051); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		A10000000000000000000041 = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000052, A10000000000000000000053); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		A10000000000000000000042 = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000054, A10000000000000000000055); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		A10000000000000000000043 = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000056, A10000000000000000000057); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+
+		A10000000000000000000050 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+		};
+		A10000000000000000000051 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+		};
+		A10000000000000000000052 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "$(MOLA_SIGN_IN_ENTITLEMENTS)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Mola-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "雅思魔啦";
+				INFOPLIST_KEY_LSApplicationCategoryType = public.app-category.education;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "录制并在本机保存你的 Part 2 练习，供回放和自评。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				MARKETING_VERSION = 0.6.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yasimola.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+			};
+		};
+		A10000000000000000000053 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "$(MOLA_SIGN_IN_ENTITLEMENTS)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Mola-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "雅思魔啦";
+				INFOPLIST_KEY_LSApplicationCategoryType = public.app-category.education;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "录制并在本机保存你的 Part 2 练习，供回放和自评。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				MARKETING_VERSION = 0.6.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yasimola.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+			};
+		};
+		A10000000000000000000054 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yasimola.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Mola.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Mola";
+			};
+		};
+		A10000000000000000000055 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yasimola.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Mola.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Mola";
+			};
+		};
+		A10000000000000000000056 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yasimola.app.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = Mola;
+			};
+		};
+		A10000000000000000000057 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yasimola.app.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = Mola;
+			};
+		};
+	};
+	rootObject = A10000000000000000000001;
+}

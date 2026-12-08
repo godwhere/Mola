@@ -1,0 +1,9 @@
+fastapi==0.116.1
+uvicorn==0.35.0
+psycopg[binary]==3.2.9
+pydantic==2.11.7
+httpx==0.28.1
+PyJWT[crypto]==2.10.1
+cryptography==45.0.6
+app-store-server-library==3.1.2
+cos-python-sdk-v5==1.9.45
