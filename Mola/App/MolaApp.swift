@@ -69,7 +69,11 @@ private struct AppRoot: View {
             }
         }
         .tint(MolaTheme.link)
-        .task { StudyReminders.cancelLegacyNotifications() }
+        // Notification cleanup is best-effort and must not block the first frame
+        // while the simulator or system notification service is warming up.
+        .task(priority: .utility) {
+            Task.detached(priority: .utility) { StudyReminders.cancelLegacyNotifications() }
+        }
         .task {
             if store == nil, !startupFailed { load() }
         }

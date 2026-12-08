@@ -8,6 +8,12 @@ Mola 是一款面向 IELTS Academic 的原生 iPhone 练习工具。我想让每
 
 本仓库是**源码和演示版**，不是 App Store 发布，也不附带完整题库、词典数据或音频包。Mola 是独立项目，与 IELTS 官方无关。
 
+## 项目展示
+
+下图为公开演示版在 iPhone 模拟器上的首次启动界面，不是 App Store 截图。
+
+<img src="docs/images/mola-ios-start.png" width="245" alt="Mola 首次启动：基础学习、专项测试和收藏入口">
+
 ## 能体验什么
 
 - **基础学习**：浏览词汇、语法和原创短文示例。阅读支持分段精读、点词、收藏和进度恢复。
